@@ -7,19 +7,29 @@
 
 /* UNIVERSAL */
 
-html,
+html {
+  /* background-color: #18197D; */
+  background: url("/images/background.png");
+background-size: contain;}
+
 body {
   height: 100%;
-  width: 100%;
-  margin: 0;
+  width: 90%;
+  margin: 5%;
   padding: 0;
-  left: 0;
-  top: 0;
+  
   font-size: 100%;
-  background-image: url("../images/background.png");
+  background-color: rgb(27, 28, 77);
+
+ border: 5px double #E4CC74;
+ border-radius: 0px;
+ background: url("/images/inner_bg.png");
+ background-size: contain;
+
+  /*background: url("/images/background.png");
  
   
-  background-size: cover;
+  background-size: contain;
   /* background-color: rgb(31,44,62); */
   
 }
@@ -35,20 +45,26 @@ body {
 /* TYPOGRAPHY */
 
 h1 {
-  font-size: 2.5rem;
+  font-size: 3rem;
+ 
+  color: #E4CC74;
 }
 
 h2 {
   font-size: 2rem;
   text-align: center;
+  color: #141E28;
 }
 
 h3 {
-  font-size: 1.375rem;
+    font-size: 3rem;
+ 
+  color: #141E28;
 }
 
 h4 {
   font-size: 1.125rem;
+  color:rgb(237,232,212);
 }
 
 h5 {
@@ -270,23 +286,10 @@ p {
   width: 100%;
   max-width: 700px;
   padding: 5px;
-  display: block;
-  margin: auto;
-}
-
-.L_img-size {
-  /* max-height: 1000px;
-  width:auto; */
-  box-sizing: border-box;
-  position: relative;
-  width: 100%;
-  max-width: 1400px;
-  padding: 5px;
-  display: block;
-  margin: auto;
 }
 .logo-size {
   display: block;
+  margin-top: 5%;
   margin-left: auto;
   margin-right: auto;
   width: 50%;
