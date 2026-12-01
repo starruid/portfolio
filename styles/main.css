@@ -67,7 +67,7 @@
     text-transform: uppercase;
     overflow: hidden;
     background-color:  rgb(237,232,212);
-     background: url("/images/nav.png");
+     background: url("../images/nav.png");
      background-size: cover;
     font-family: Arial;
     border-radius: 0px;
