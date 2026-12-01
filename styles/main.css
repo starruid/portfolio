@@ -15,7 +15,7 @@
     background-color: #E4CC74;
     border: 20px solid transparent;
     padding: 3px;
-    border-image: url(/images/border.png) 60 round;
+    border-image: url(../images/border.png) 60 round;
 }
 
 .homepage_project_image {
