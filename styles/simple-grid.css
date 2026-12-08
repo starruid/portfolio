@@ -23,7 +23,7 @@ body {
 
  border: 5px double #E4CC74;
  border-radius: 0px;
- background: url("../images/inner_bg.png");
+ background: url("../images/inner_bg.webp");
  background-size: contain;
 
   /*background: url("/images/background.png");
